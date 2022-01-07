@@ -2,11 +2,11 @@
 
 An application for finding and sharing EDM-related events. Users can host events themselves or browse and RSVP to attend upcoming events.
 
-## [Feature List](https://github.com/christywchen/wiki/carpe-diem/Feature-List)
+## [Feature List](https://github.com/christywchen/carpe-diem/wiki#feature-list)
 
 List of features for the app. 
 
-## [Database Schema](https://github.com/christywchen/carpe-diem/Database-Schema)
+## [Database Schema](https://github.com/christywchen/carpe-diem/wiki#database-schema)
 
 PostgresQL database schema. The database will store information regarding users, events, and attributes related to events.
 
