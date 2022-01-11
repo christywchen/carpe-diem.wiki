@@ -1,4 +1,4 @@
-# /events
+## /events
 Authenticated users can create events and edit or delete events that they own.
 ```
 GET /api/events
@@ -8,13 +8,13 @@ PATCH /api/events/:eventId
 DELETE /api/events/:eventId
 ```
 
-# /categories
+## /categories
 Authenticated users can tag events they own by the provided categories.
 ```
 GET /api/categories
 ```
 
-# /venues
+## /venues
 Authenticated users can add and update venues. 
 ```
 GET /api/venues
