@@ -8,7 +8,7 @@ List of features for the app.
 
 ## [Database Schema](https://github.com/christywchen/carpe-diem/wiki#database-schema)
 
-PostgresQL database schema. The database will store information regarding users, events, and attributes related to events.
+The database will store information regarding users, events, and attributes related to events.
 
 ## [API Documentation](https://github.com/christywchen/carpe-diem/wiki/API-Routes)
 
