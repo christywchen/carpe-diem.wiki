@@ -1,4 +1,4 @@
-## Authentication: Account Login/Signup
+## Authentication Feature: Account Login/Signup
 * Users can sign up, log in, log out
 * Unauthenticated users can see a feed of events on the homepage
 * Once authenticated, users can also see events that pertain to them as well as create events.
