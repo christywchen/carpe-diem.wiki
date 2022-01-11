@@ -1,0 +1,53 @@
+# Database Schema
+
+## `Users`
+| Column Type  | Data Type | Details |
+| ------------- | ------------- | ------------- |
+| id  | integer  | primary key, unique, not null |
+| email  | email | unique, not null |
+| username  | string | unique, not null |
+| firstName  | string | |
+| lastName  | string  | | 
+| password  | binary | not null |
+
+## `Events`
+* Validations for events are at the API and frontend level.
+* For instance, if the host chooses to publish the event, the server will check that the record has all the necessary components before sending to the database and publishing on the frontend for the public. 
+* If the event remains unpublished (draft), only the event host can access it via the dashboard. The host can complete fields at their discretion until it is ready to be published.
+
+| Column Type  | Data Type | Details |
+| ------------- | ------------- | ------------- |
+| id  | integer  | primary key, unique, not null |
+| name  | string  | |
+| startTime  | date  | |
+| endTime  | date  | |
+| description  | text  | |
+| capacity  | integer  | |
+| secretLocation | boolean  | |
+| eventUrl | text  | |
+| imageUrl | text  | |
+| published | boolean  | not null |
+| hostId | integer  | not null |
+| venueId  | integer  | |
+| categoryId  | integer  | |
+* `hostId` references `Users` table (userId)
+* `venueId` references `Venues` table
+* `categoryId` references `Categories` table
+
+## `Categories`
+| Column Type  | Data Type | Details |
+| ------------- | ------------- | ------------- |
+| id  | integer  | primary key, unique, not null |
+| name  | string  | unique, not null |
+
+## `Venues`
+| Column Type  | Data Type | Details |
+| ------------- | ------------- | ------------- |
+| id  | integer  | primary key, unique, not null |
+| name  | string  | not null |
+| address  | string  | not null |
+| city  | string  | not null |
+| state  | string  | not null |
+| zip  | string  | not null |
+| lat  | numeric  | |
+| lng  | numeric  | |
