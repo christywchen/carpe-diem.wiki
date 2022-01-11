@@ -1,0 +1,17 @@
+## /events
+The root url ``/`` automatically redirects all authenticated and unauthenticated users to ``/event``, which houses a list of all upcoming events.
+
+```
+GET /
+GET /events
+GET /events/new
+GET /events/:eventId
+GET /events/:eventId/edit
+```
+
+## /login
+If unauthenticated users try to access ``/events/new`` to create a new event, they will be redirected to a login page.
+
+```
+GET /login
+```
