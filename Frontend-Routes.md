@@ -1,5 +1,5 @@
 ## /events
-The root url ``/`` automatically redirects all authenticated and unauthenticated users to ``/event``, which houses a list of all upcoming events.
+The root url ``/`` automatically redirects all authenticated and unauthenticated users to ``/event``, which houses a list of all upcoming events. Other pages that branch off this route are pages for viewing individual events, creating events, and editing events.
 
 ```
 GET /
