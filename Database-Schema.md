@@ -50,3 +50,4 @@
 | zip  | string  | not null |
 | lat  | numeric  | |
 | lng  | numeric  | |
+| published  | boolean  | |
