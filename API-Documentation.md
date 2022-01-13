@@ -1,3 +1,11 @@
+## /user
+Users can get authenticated. Authenticated users can see events they've published or drafted.
+```
+/
+/:userId/events/published
+/:userId/events/drafts
+```
+
 ## /events
 Authenticated users can create events and edit or delete events that they own.
 ```
