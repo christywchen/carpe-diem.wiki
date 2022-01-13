@@ -29,7 +29,7 @@
 | hostId | integer  | not null |
 | venueId  | integer  | |
 | categoryId  | integer  | |
-* `hostId` references `Users` table (userId)
+* `hostId` references `Users` table (id)
 * `venueId` references `Venues` table
 * `categoryId` references `Categories` table
 
