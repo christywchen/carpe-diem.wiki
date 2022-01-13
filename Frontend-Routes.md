@@ -1,5 +1,5 @@
 ## /events
-The root url ``/`` automatically redirects all authenticated and unauthenticated users to ``/event``, which houses a list of all upcoming events. Other pages that branch off this route are pages for viewing individual events, creating events, and editing events.
+The root url `/` automatically redirects all authenticated and unauthenticated users to `/event`, which houses a list of all upcoming events. Other pages that branch off this route are pages for viewing individual events, creating events, and editing events.
 
 ```
 GET /
@@ -10,14 +10,14 @@ GET /events/:eventId/edit
 ```
 
 ## /login
-If unauthenticated users try to access ``/events/new`` to create a new event, they will be redirected to a login page.
+If unauthenticated users try to access `/events/new` to create a new event, they will be redirected to a login page.
 
 ```
 GET /login
 ```
 
 ## /dashboard
-A dashboard in which authenticated users can view the events they've published or drafted. ``/dashboard`` automatically redirects to ``/dashboard/all``
+A dashboard in which authenticated users can view the events they've published or drafted. `/dashboard` automatically redirects to ``/dashboard/all``
 ```
 GET /dashboard
 GET /dashboard/all
