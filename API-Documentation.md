@@ -1,9 +1,9 @@
 ## /user
 Users can get authenticated. Authenticated users can see events they've published or drafted.
 ```
-/
-/:userId/events/published
-/:userId/events/drafts
+GET /
+GET /:userId/events/published
+GET /:userId/events/drafts
 ```
 
 ## /events
