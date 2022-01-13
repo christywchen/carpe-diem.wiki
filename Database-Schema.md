@@ -43,11 +43,11 @@
 | Column Type  | Data Type | Details |
 | ------------- | ------------- | ------------- |
 | id  | integer  | primary key, unique, not null |
-| name  | string  | not null |
-| address  | string  | not null |
-| city  | string  | not null |
-| state  | string  | not null |
-| zip  | string  | not null |
+| name  | string  | |
+| address  | string  | |
+| city  | string  | |
+| state  | string  | |
+| zip  | string  | |
 | lat  | numeric  | |
 | lng  | numeric  | |
-| published  | boolean  | |
+| published  | boolean  | not null |
