@@ -22,6 +22,7 @@
 | description  | text  | |
 | capacity  | integer  | |
 | secretLocation | boolean  | |
+| virtualEvent | boolean  | |
 | eventUrl | text  | |
 | imageUrl | text  | |
 | published | boolean  | not null |
