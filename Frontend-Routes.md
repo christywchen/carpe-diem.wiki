@@ -15,3 +15,11 @@ If unauthenticated users try to access ``/events/new`` to create a new event, th
 ```
 GET /login
 ```
+
+## /dashboard
+A dashboard in which authenticated users can view the events they've published or drafted. ``/dashboard`` automatically redirects to ``/dashboard/all``
+```
+GET /dashboard
+GET /dashboard/all
+GET /dashboard/published
+GET /dashboard/drafts
