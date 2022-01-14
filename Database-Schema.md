@@ -51,3 +51,6 @@
 | lat  | numeric  | |
 | lng  | numeric  | |
 | published  | boolean  | not null |
+
+## `Other Tables`
+The database also outlines relationships with other tables, including tables for liked events, registered events, artists, and genres. These have not been implemented as features in the site and are meant for future updates.
