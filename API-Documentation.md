@@ -30,6 +30,7 @@ GET /api/venues/:venueId
 POST /api/venues
 PATCH /api/venues/:venueId
 
+
 ## /registrations
 Authenticated users can view the events they've registered to attend.
 ```
