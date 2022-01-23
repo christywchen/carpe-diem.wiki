@@ -2,15 +2,15 @@
 
 An application for finding and sharing EDM-related events. Users can host events themselves or browse and RSVP to attend upcoming events.
 
-## [Feature List](https://github.com/christywchen/carpe-diem/wiki#feature-list)
+## [Feature List](https://github.com/christywchen/carpe-diem/wiki/Feature-List)
 
 List of features for the app. 
 
-## [Database Schema](https://github.com/christywchen/carpe-diem/wiki#database-schema)
+## [Database Schema](https://github.com/christywchen/carpe-diem/wiki/Database-Schema)
 
 The database will store information regarding users, events, and attributes related to events.
 
-## [API Documentation](https://github.com/christywchen/carpe-diem/wiki/API-Routes)
+## [API Documentation](https://github.com/christywchen/carpe-diem/wiki/API-Documentation)
 
 API routes that return JSON. Frontend routes will utilize the API routes to access the database from the backend. 
 
