@@ -18,7 +18,7 @@ DELETE /api/events/:eventId
 ```
 
 ## /categories
-Authenticated users can tag events they own by the provided categories.
+Users can get a list of event categories.
 ```
 GET /api/categories
 ```
