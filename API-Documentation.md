@@ -4,6 +4,7 @@ Users can get authenticated. Authenticated users can see events they've publishe
 GET /api/users
 GET /api/users/:userId/events/published
 GET /api/users/:userId/events/drafts
+GET /api/users/:userId/events/registered
 ```
 
 ## /events
@@ -34,7 +35,6 @@ PATCH /api/venues/:venueId
 ## /registrations
 Authenticated users can view the events they've registered to attend.
 ```
-GET /api/registrations/users/:userId
 POST /api/registrations/users/:userId/events/:eventId
 DELETE /api/registrations/:registrationId
 ```
