@@ -52,5 +52,13 @@
 | lng  | numeric  | |
 | published  | boolean  | not null |
 
+## `Registrations`
+| Column Type  | Data Type | Details |
+| ------------- | ------------- | ------------- |
+| userId  | integer  | |
+| eventId  | integer  | |
+* `userId` references `Users` table
+* `eventId` references `Events` table
+
 ## `Other Tables`
 The database also outlines additional tables, some of which bridge relationships between other tables, including tables for liked events, registered events, artists, and genres. These have not yet been implemented as features in the application and are meant for future updates.
