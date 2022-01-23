@@ -26,9 +26,9 @@
 | eventUrl | text  | |
 | imageUrl | text  | |
 | published | boolean  | not null |
-| hostId | integer  | not null |
-| venueId  | integer  | |
-| categoryId  | integer  | |
+| hostId | integer  | foreign key, not null |
+| venueId  | integer  | foreign key |
+| categoryId  | integer  | foreign key |
 * `hostId` references `Users` table (id)
 * `venueId` references `Venues` table
 * `categoryId` references `Categories` table
@@ -55,8 +55,8 @@
 ## `Registrations`
 | Column Type  | Data Type | Details |
 | ------------- | ------------- | ------------- |
-| userId  | integer  | |
-| eventId  | integer  | |
+| userId  | integer  | foreign key, not null |
+| eventId  | integer  | foreign key, not null |
 * `userId` references `Users` table
 * `eventId` references `Events` table
 
