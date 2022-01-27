@@ -18,7 +18,7 @@ Users can create, read, update, and delete events.
 
 ## Additional Features:
 * **Browsing Events**:
-   * When browsing events, users can sort events by category.
+   * When browsing events, users can sort events by category. Only published events are visible.
 * **Event Registration**:
    * Authenticated users can click to register for an event.
    * Authenticated users can view their registered events on a separate page.
@@ -26,3 +26,4 @@ Users can create, read, update, and delete events.
 ## Planned Features:
 * All users can see a feed up upcoming events, events by genre, events by artist.
 * Events can be tagged and sorted by performing artist(s) and genre(s).
+* New artists and genres can be added to the database via the event creation or event updating form if they don't already exist.
