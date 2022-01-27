@@ -18,9 +18,10 @@ DELETE /api/events/:eventId
 ```
 
 ## /categories
-Users can get a list of event categories.
+Users can get a list of event categories as well as view events by category.
 ```
 GET /api/categories
+GET /api/categories/:category/events
 ```
 
 ## /venues
@@ -35,6 +36,5 @@ PATCH /api/venues/:venueId
 ## /registrations
 Authenticated users can register or de-register for events.
 ```
-POST /api/registrations/users/:userId/events/:eventId
-DELETE /api/registrations/:registrationId
-```
+POST /api/registrations
+DELETE /api/registrations/events/:eventId/users/:userId```
