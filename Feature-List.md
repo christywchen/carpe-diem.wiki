@@ -16,7 +16,13 @@ Users can create, read, update, and delete events.
 * **Delete Event**:
    * Hosts can delete an event.
 
+## Additional Features:
+* **Browsing Events**:
+   * When browsing events, users can sort events by category.
+* **Event Registration**:
+   * Authenticated users can click to register for an event.
+   * Authenticated users can view their registered events on a separate page.
+
 ## Planned Features:
 * All users can see a feed up upcoming events, events by genre, events by artist.
-* Logged in users can register attend an event.
-* Logged in users can 'like' an event so it is bookmarked for them.
+* Events can be tagged and sorted by performing artist(s) and genre(s).
