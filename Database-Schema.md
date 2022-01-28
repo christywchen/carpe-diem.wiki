@@ -55,6 +55,7 @@
 ## `Registrations`
 | Column Type  | Data Type | Details |
 | ------------- | ------------- | ------------- |
+| id  | integer  | primary key, unique, not null |
 | userId  | integer  | foreign key, not null |
 | eventId  | integer  | foreign key, not null |
 * `userId` references `Users` table
