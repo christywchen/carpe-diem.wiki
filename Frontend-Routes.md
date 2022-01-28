@@ -25,9 +25,13 @@ GET /login
 
 ## /dashboard
 A dashboard in which authenticated users can view the events they've published or drafted. `/dashboard` automatically redirects to ``/dashboard/all``
+
+Users can also view their event registrations at ```/dashboard/tickets```
+
 ```
 GET /dashboard
 GET /dashboard/all
 GET /dashboard/published
 GET /dashboard/drafts
+GET /dashboard/tickets
 ```
