@@ -58,6 +58,7 @@
 | id  | integer  | primary key, unique, not null |
 | userId  | integer  | foreign key, not null |
 | eventId  | integer  | foreign key, not null |
+* `userId` and `eventId` combination must be unique.
 * `userId` references `Users` table
 * `eventId` references `Events` table
 
