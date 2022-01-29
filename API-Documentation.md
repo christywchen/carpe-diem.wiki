@@ -37,4 +37,5 @@ PATCH /api/venues/:venueId
 Authenticated users can register or de-register for events.
 ```
 POST /api/registrations
-DELETE /api/registrations/events/:eventId/users/:userId```
+DELETE /api/registrations/events/:eventId/users/:userId
+```
