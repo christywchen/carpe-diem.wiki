@@ -16,7 +16,7 @@ API routes that return JSON. Frontend routes will utilize the API routes to acce
 
 They will take requests from the frontend and create, edit, and modify records in the database.
 
-## [Frontend routes](https://github.com/christywchen/carpe-diem/wiki/Frontend-Routes)
+## [Frontend Routes](https://github.com/christywchen/carpe-diem/wiki/Frontend-Routes)
 
 Routes that return HTML pages where users can create events and interact with them.
 
