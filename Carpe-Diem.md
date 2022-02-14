@@ -1,5 +1,3 @@
-# Carpe Diem
-
 An application for finding and sharing EDM-related events. Users can host events themselves or browse and RSVP to attend upcoming events.
 
 ## [Feature List](https://github.com/christywchen/carpe-diem/wiki/Feature-List)
